@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Animated Landing Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header glass">
+    <div class="header-left">
+      <div class="logo">R</div>
+      <div class="brand">
+        <div class="brand-title">Rahil Studio</div>
+        <div class="brand-subtitle">Smooth animated web experiences</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="#s1" data-scroll>Home</a>
+      <a href="#s2" data-scroll>Features</a>
+      <a href="#s3" data-scroll>Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="s1" class="section section-1">
+    <div class="bg-orbit bg-orbit-1"></div>
+    <div class="bg-orbit bg-orbit-2"></div>
+
+    <div class="section-inner">
+      <div class="section-tag">Premium demo project</div>
+      <h1 class="section-title gradient-text">
+        Smooth Animated Landing
+      </h1>
+      <p class="section-subtitle">
+        Modern glass UI, advanced animations and responsive layout –
+        a perfect example for your freelance portfolio.
+      </p>
+
+      <div class="section-actions">
+        <button class="btn btn-primary" id="exploreBtn">
+          Explore features
+          <span class="btn-glow"></span>
+        </button>
+        <button class="btn btn-ghost" id="scrollDownBtn">
+          Scroll down
+        </button>
+      </div>
+
+      <div class="hero-badges">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Animations</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="s2" class="section section-2">
+    <div class="section-inner">
+      <div class="section-tag">What this demo shows</div>
+      <h2 class="section-title">
+        Interactive features & smooth UI
+      </h2>
+      <p class="section-subtitle">
+        This page demonstrates complex front-end animations: scroll-based
+        reveals, tilt effects, animated buttons and glassmorphism interface.
+      </p>
+
+      <div class="cards">
+        <div class="card" data-tilt>
+          <div class="card-icon">⚡</div>
+          <div class="card-title">Scroll animations</div>
+          <div class="card-text">
+            Sections smoothly appear on scroll using Intersection Observer
+            and keyframe transitions.
+          </div>
+        </div>
+        <div class="card" data-tilt>
+          <div class="card-icon">🎨</div>
+          <div class="card-title">Glassmorphism UI</div>
+          <div class="card-text">
+            Blurred panels, neon glows and layered gradients build
+            a premium look and feel.
+          </div>
+        </div>
+        <div class="card" data-tilt>
+          <div class="card-icon">📱</div>
+          <div class="card-title">Responsive layout</div>
+          <div class="card-text">
+            The layout adapts to mobile and desktop, ready for real
+            client projects and landing pages.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / CTA -->
+  <section id="s3" class="section section-3">
+    <div class="section-inner">
+      <div class="section-tag">For clients</div>
+      <h2 class="section-title">
+        Ready to build something for you
+      </h2>
+      <p class="section-subtitle">
+        Use this demo as a showcase. You can show it to clients and say:
+        “I can create animated, responsive and modern websites like this.”
+      </p>
+
+      <form class="contact-form" id="fakeContactForm">
+        <div class="form-row">
+          <input
+            type="text"
+            class="input"
+            placeholder="Your name"
+            required
+          />
+        </div>
+        <div class="form-row">
+          <input
+            type="email"
+            class="input"
+            placeholder="Your email"
+            required
+          />
+        </div>
+        <div class="form-row">
+          <textarea
+            class="input textarea"
+            rows="3"
+            placeholder="Short message or project idea"
+            required
+          ></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">
+          Send demo request
+          <span class="btn-glow"></span>
+        </button>
+        <div class="form-note">
+          This form is a demo – when you click the button,
+          a success animation appears.
+        </div>
+        <div class="form-success" id="formSuccess">
+          ✅ Message sent (demo). Buttons, form and animations are working.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    ↑
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
